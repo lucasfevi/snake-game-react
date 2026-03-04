@@ -1,11 +1,7 @@
-import "./App.css";
+import Game from "./game/Game";
 
 function App() {
-  return (
-    <>
-      <h1>Coding Challenge</h1>
-    </>
-  );
+  return <Game />;
 }
 
 export default App;
